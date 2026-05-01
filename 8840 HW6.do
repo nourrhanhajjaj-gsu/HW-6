@@ -1,7 +1,5 @@
 /*********************************
 *ECON 8840 Homework 6 Do File
-* Name: Zenab Okolo
-* Panther ID: 002873689
 *********************************/
 
 clear all
